@@ -1,13 +1,13 @@
 {
   "username": "jamesVLK",
-  "generated_at": "2026-11-28T18:14:45.464172+00:00",
+  "generated_at": "2026-11-29T18:41:37.879235+00:00",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 285,
-  "active_days": 62,
-  "average_per_active_day": 4.6,
+  "total_contributions": 283,
+  "active_days": 61,
+  "average_per_active_day": 4.64,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -23,34 +23,6 @@
     "count": 25
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 2
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1505,6 +1477,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
